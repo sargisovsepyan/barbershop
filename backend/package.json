@@ -12,7 +12,7 @@
   "author": "Sargis Hovsepyan",
   "license": "ISC",
   "devDependencies": {
-    "nodemon": "^1.19.4"
+    "nodemon": "^3.1.14"
   },
   "dependencies": {
     "body-parser": "^1.15.2",
